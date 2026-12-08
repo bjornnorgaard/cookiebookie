@@ -5,7 +5,7 @@ import { Months } from "#lib/types/months.ts";
 export const alooGobi: Recipe = {
     slug: "aloo-gobi",
     title: "Aloo Gobi",
-    shortDesc: "Kartofler og blomkål på dannelsesrejse til Indien. De kommer hjem som helt nye mennesker.",
+    shortDesc: "Blomkål, du rent faktisk gider spise. Ja, jeg er også overrasket.",
     author: "Bjørn Nørgaard",
     prepTime: "PT15M",
     cookTime: "PT30M",
@@ -16,7 +16,7 @@ export const alooGobi: Recipe = {
     datePublished: new Date(2026, Months.December, 8),
     diets: ['vegetarian'],
     nutrition: { kcalPerServing: 712, proteinG: 20, carbsG: 134, fatG: 14 },
-    longDesc: "Endnu et kort fra måltidskassen, som nu er vores. Aloo betyder kartoffel og gobi betyder blomkål - så har du også lært noget i dag. Ovnen tager det hårde slæb, mens du hygger dig med en gryde sauce. Chilien kan sagtens blive væk, hvis nogen ved bordet er sarte.",
+    longDesc: "Aloo er kartoffel, gobi er blomkål - nu kan du spille klog ved bordet, og det ved jeg, du gør. Har du det stramt med blomkål, er det fordi nogen har kogt den ihjel for dig. Her bliver den bagt og druknet i krydderier, som et ordentligt menneske ville gøre det.",
     ingredients: [
         { name: "Kartofler", amount: { qty: 1000, unit: "g" } },
         { name: "Blomkål", amount: { qty: 550, unit: "g" } },
@@ -43,39 +43,39 @@ export const alooGobi: Recipe = {
     ],
     steps: [
         {
-            title: "Ris i hi",
-            desc: "Tænd ovnen på 240 grader, eller 220 med varmluft. Kog {{Vand til ris}} vand, smid ris og lidt salt i og lad det koge under låg ved middellav varme i 10 minutter. Så tages gryden af varmen, hvor den hviler i 10 minutter mere. Låget bliver på - ingen smugkig!",
+            title: "Rør ikke ved låget",
+            desc: "Ovnen tændes på 240 grader, eller 220 med varmluft. Kog {{Vand til ris}} vand, hæld ris og lidt salt i, og giv dem 10 minutter under låg ved middellav varme. Så af varmen og 10 minutter mere i fred. Løfter du låget for at kigge, har du ikke fortjent ris.",
             timers: [{ label: "Ris", minutes: 10 }],
         },
         {
-            title: "Tern og buketter",
-            desc: "Skær kartoflerne i 2 cm tern (skrællen bliver på) og blomkålen i 3 cm buketter. Ud på en plade med bagepapir, lidt olivenolie, salt og peber, og vend rundt. Brug hellere to plader end at stable. De skal have 20-25 minutter, eller til de er møre.",
+            title: "Skrællen bliver, brok dig til en anden",
+            desc: "Kartofler i 2 cm tern og blomkål i 3 cm buketter - find bare linealen frem. Fordel på bagepapir med lidt olivenolie, salt og peber, og vend rundt. Stabler du dem, får du dampet tristhed, så brug to plader. 20-25 minutter, til de er møre.",
             timers: [{ label: "Ovn", minutes: 20, maxMinutes: 25 }],
         },
         {
-            title: "Snittetid",
-            desc: "Mens ovnen arbejder, skal du også. Løg i tynde halve skiver, hvidløg og ingefær rives fint, chilien flækkes, befries for kerner og hakkes. Tomat og koriander hakkes fint.",
+            title: "Ingen pause til dig",
+            desc: "Troede du, at du skulle sidde ned? Løg i tynde halve skiver, hvidløg og ingefær på rivejernet (pas på knoerne), chilien flækkes og mister kernerne, og tomat og koriander hakkes fint. Pil dig ikke i øjet bagefter. Jeg mener det.",
         },
         {
-            title: "Løg i front",
-            desc: "Lidt olivenolie i en gryde ved middelhøj varme. Løgene får 3-4 minutter med salt, til de er bløde i knæene.",
+            title: "Tudetid",
+            desc: "Lidt olivenolie i en gryde ved middelhøj varme. Løgene får salt og 3-4 minutter, til de har opgivet al modstand.",
             timers: [{ label: "Løg", minutes: 3, maxMinutes: 4 }],
         },
         {
-            title: "Sovsemageren",
-            desc: "Smid tomat, chili, hvidløg, ingefær og alle krydderierne i til løgene og steg i 4-5 minutter. Skru ned til middel, hæld {{Vand til sauce}} vand ved og lad det simre 2-3 minutter, til det tykner lidt.",
+            title: "Nu dufter her endelig af noget",
+            desc: "Tomat, chili, hvidløg, ingefær og alle krydderierne ned til løgene i 4-5 minutter. Skru ned til middel, hæld {{Vand til sauce}} vand ved og lad det simre 2-3 minutter, til det gider hænge sammen.",
             timers: [
                 { label: "Steg", minutes: 4, maxMinutes: 5 },
                 { label: "Simre", minutes: 2, maxMinutes: 3 },
             ],
         },
         {
-            title: "Familiesammenføring",
-            desc: "Vend de bagte grønsager og koriander ned i saucen. Nu ligner det noget.",
+            title: "Alle mand i gryden",
+            desc: "Vend de bagte grønsager og koriander i saucen. Smag på en kartoffel, bare for kvalitetens skyld. Og så lige en til.",
         },
         {
-            title: "Anret og nyd",
-            desc: "Ris og aloo gobi i dybe tallerkener, en klat chutney og en klat yoghurt på toppen. Velbekomme!",
+            title: "Slå dig løs",
+            desc: "Ris og aloo gobi i dybe tallerkener, chutney og yoghurt på toppen. Spørger nogen, hvor kødet er, må de gerne tage opvasken.",
         },
     ],
 };
