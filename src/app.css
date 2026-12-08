@@ -31,8 +31,10 @@ html[data-mode='dark'] { color-scheme: dark; }
 	@media (prefers-color-scheme: dark) { &:where(:root:not([data-mode]), :root:not([data-mode]) *) { @slot; } }
 }
 
+/* No global `scroll-behavior: smooth`: SvelteKit resets to the top with scrollTo(0, 0) after each navigation, and a
+   smooth root would animate that reset underneath the page transition (the new page appears at the old scroll
+   position, then slides up while the photo morphs). The few in-page scrolls ask for smooth themselves. */
 html {
-	scroll-behavior: smooth;
 	-webkit-text-size-adjust: 100%;
 }
 body {
@@ -154,6 +156,11 @@ p { text-wrap: pretty; }
 ::view-transition-group(*) { animation-duration: 650ms; animation-timing-function: var(--ease-out-expo); }
 ::view-transition-image-pair(*) { isolation: auto; }
 ::view-transition-old(*), ::view-transition-new(*) { mix-blend-mode: normal; }
+/* The header is its own group so it holds still while the page underneath slides; old and new just cross-fade. */
+::view-transition-group(site-header) { animation-duration: 300ms; }
+/* A shared element is already moved by its view-transition group; its own entrance animation on the new page
+   would stack a second motion on top of the morph and make it wobble. Only during page navigation. */
+html.nav-vt .vt-shared { animation: none; }
 
 /* Custom checkbox: a real <input>, so keyboard + screen readers work; drawn as a clear empty box that fills on check. */
 .tick {

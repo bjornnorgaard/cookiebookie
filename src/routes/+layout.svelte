@@ -34,18 +34,21 @@
 		if (!document.startViewTransition) return;
 		if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
+		const root = document.documentElement;
+		root.classList.add('nav-vt');
 		return new Promise((resolve) => {
-			document.startViewTransition(async () => {
+			const transition = document.startViewTransition(async () => {
 				resolve();
 				await navigation.complete;
 			});
+			transition.finished.finally(() => root.classList.remove('nav-vt'));
 		});
 	});
 </script>
 
 <div class="scroll-progress" aria-hidden="true"></div>
 
-<header class="sticky top-0 z-50">
+<header class="sticky top-0 z-50" style:view-transition-name="site-header">
 	<div
 		class="header-bg pointer-events-none absolute inset-0 border-b border-surface-300-700 bg-surface-50/80 opacity-0 backdrop-blur-xl dark:bg-surface-950/80"
 		aria-hidden="true"

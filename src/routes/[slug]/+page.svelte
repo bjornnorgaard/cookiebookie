@@ -84,7 +84,7 @@
 			{/each}
 		</div>
 		<h1
-			class="reveal font-display text-4xl font-semibold leading-[1.08] sm:text-6xl"
+			class="reveal vt-shared font-display text-4xl font-semibold leading-[1.08] sm:text-6xl"
 			style="--i:2"
 			style:view-transition-name="title-{recipe.slug}"
 		>
