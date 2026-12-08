@@ -609,5 +609,107 @@
   "steps": [
    "Det skal blandes. Du kan godt."
   ]
+ },
+ "hakkeboffer-med-tabouleh": {
+  "file": "hakkeboffer-med-tabouleh.ts",
+  "yield": 4,
+  "ingredients": [
+   [
+    "Hakket oksekød",
+    "450 g"
+   ],
+   [
+    "Bulgur",
+    "170 g"
+   ],
+   [
+    "Fetaost",
+    "200 g"
+   ],
+   [
+    "Yoghurt",
+    "150 g"
+   ],
+   [
+    "Agurk",
+    "1 stk."
+   ],
+   [
+    "Tomater",
+    "2 stk."
+   ],
+   [
+    "Løg",
+    "2 stk."
+   ],
+   [
+    "Citron",
+    "1 stk."
+   ],
+   [
+    "Bredbladet persille",
+    "1 bundt"
+   ],
+   [
+    "Æg",
+    "2 stk."
+   ],
+   [
+    "Rasp",
+    "50 g"
+   ],
+   [
+    "Vand",
+    "4,5 dl"
+   ],
+   [
+    "Olivenolie",
+    "2 spsk. (plus lidt til panden)"
+   ],
+   [
+    "Tomatpuré",
+    "1 spsk."
+   ],
+   [
+    "Bouillon",
+    "8 g"
+   ],
+   [
+    "Oregano",
+    "1 tsk."
+   ],
+   [
+    "Basilikum",
+    "1 tsk."
+   ],
+   [
+    "Rosmarin",
+    "½ tsk."
+   ],
+   [
+    "Timian",
+    "½ tsk."
+   ],
+   [
+    "Hvidløgspulver",
+    "½ tsk."
+   ],
+   [
+    "Chiliflager",
+    "¼ tsk."
+   ],
+   [
+    "Salt og peber",
+    ""
+   ]
+  ],
+  "steps": [
+   "Kog 4,5 dl vand i en gryde. Smid bulgur, bouillon og lidt salt i, læg låg på og skru ned til middellav varme. Den skal have 9-10 minutter, eller til den har lidt bid endnu.",
+   "Hak løgene fint. Bland kød, halvdelen af løgene, rasp, æg, tomatpuré, alle krydderierne og halvdelen af fetaen med salt og peber. Form en bøf til hver - retfærdighed er vigtigt.",
+   "Lidt olivenolie på panden ved middelhøj varme. Bøfferne får 4-5 minutter på hver side. De er først færdige, når de er gennemstegte og ikke har antydningen af rødt indeni.",
+   "Skær citronen i både og hak persillen. Rør yoghurten med et nip persille, et skvæt citronsaft, salt og peber. Så har du en dressing - flot klaret.",
+   "Hak agurk og tomater fint og bland dem med bulguren og resten af løgene. Vend resten af persillen i sammen med olivenolie og citronsaft, og smag til med salt og peber. Har du kræsne unger ved bordet, så server grønsagerne ved siden af.",
+   "Salat og bøf på tallerkenen, resten af fetaen på toppen og yoghurt henover. Server med de sidste citronbåde og se ud som om du har gjort dig umage."
+  ]
  }
 }

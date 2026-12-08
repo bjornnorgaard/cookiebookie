@@ -5,7 +5,7 @@ type Json = Record<string, any>;
 const origin = 'https://cookiebookie.dk';
 const isoDuration = /^PT(?:\d+H)?(?:\d+M)?$/;
 const isoDay = /^\d{4}-\d{2}-\d{2}$/;
-const placeholders = ['brod', 'tomatsalat', 'camillas-kikgryde', 'svinemorbrad', 'rasmus-klump-pandekager'];
+const placeholders = ['brod', 'tomatsalat', 'camillas-kikgryde', 'svinemorbrad', 'rasmus-klump-pandekager', 'hakkeboffer-med-tabouleh'];
 
 async function jsonLd(page: Page): Promise<Json[]> {
 	const raw = await page.locator('script[type="application/ld+json"]').allTextContents();

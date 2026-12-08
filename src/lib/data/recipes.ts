@@ -8,6 +8,7 @@ import {tomatsalat} from "#recipes/tomatsalat.ts";
 import {svinemorbrad} from "#recipes/spansk-svinemorbrad.ts";
 import {rasmusKlumpPandekager} from "#recipes/rasmus-klump-pandekager.ts";
 import {marryMeChickpeas} from "#recipes/marry-me-chickpeas.ts";
+import {hakkeboffer} from "#recipes/hakkeboffer-med-tabouleh.ts";
 
 // Recipes will appear in the listed order.
 export const recipes: Recipe[] = [
@@ -18,6 +19,7 @@ export const recipes: Recipe[] = [
     lasagne,
     sorensPastaret,
     marryMeChickpeas,
+    hakkeboffer,
     brod,
     tomatsalat,
     svinemorbrad,
