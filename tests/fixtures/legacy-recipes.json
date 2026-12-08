@@ -711,5 +711,84 @@
    "Hak agurk og tomater fint og bland dem med bulguren og resten af løgene. Vend resten af persillen i sammen med olivenolie og citronsaft, og smag til med salt og peber. Har du kræsne unger ved bordet, så server grønsagerne ved siden af.",
    "Salat og bøf på tallerkenen, resten af fetaen på toppen og yoghurt henover. Server med de sidste citronbåde og se ud som om du har gjort dig umage."
   ]
+ },
+ "aloo-gobi": {
+  "file": "aloo-gobi.ts",
+  "yield": 4,
+  "ingredients": [
+   [
+    "Kartofler",
+    "1000 g"
+   ],
+   [
+    "Blomkål",
+    "550 g"
+   ],
+   [
+    "Basmatiris",
+    "300 g"
+   ],
+   [
+    "Løg",
+    "4 stk."
+   ],
+   [
+    "Tomater",
+    "4 stk."
+   ],
+   [
+    "Hvidløg",
+    "4 fed"
+   ],
+   [
+    "Ingefær",
+    "4 tsk."
+   ],
+   [
+    "Chili",
+    "1 stk. (kan undværes)"
+   ],
+   [
+    "Mild Mahal krydderiblanding",
+    "16 g"
+   ],
+   [
+    "Koriander",
+    "1 bundt"
+   ],
+   [
+    "Yoghurt",
+    "150 g"
+   ],
+   [
+    "Ananaschutney",
+    "80 g"
+   ],
+   [
+    "Vand til ris",
+    "6 dl"
+   ],
+   [
+    "Vand til sauce",
+    "4 dl"
+   ],
+   [
+    "Olivenolie",
+    "2 spsk."
+   ],
+   [
+    "Salt og peber",
+    ""
+   ]
+  ],
+  "steps": [
+   "Tænd ovnen på 240 grader, eller 220 med varmluft. Kog 6 dl vand, smid ris og lidt salt i og lad det koge under låg ved middellav varme i 10 minutter. Så tages gryden af varmen, hvor den hviler i 10 minutter mere. Låget bliver på - ingen smugkig!",
+   "Skær kartoflerne i 2 cm tern (skrællen bliver på) og blomkålen i 3 cm buketter. Ud på en plade med bagepapir, lidt olivenolie, salt og peber, og vend rundt. Brug hellere to plader end at stable. De skal have 20-25 minutter, eller til de er møre.",
+   "Mens ovnen arbejder, skal du også. Løg i tynde halve skiver, hvidløg og ingefær rives fint, chilien flækkes, befries for kerner og hakkes. Tomat og koriander hakkes fint.",
+   "Lidt olivenolie i en gryde ved middelhøj varme. Løgene får 3-4 minutter med salt, til de er bløde i knæene.",
+   "Smid tomat, chili, hvidløg, ingefær og Mild Mahal i til løgene og steg i 4-5 minutter. Skru ned til middel, hæld 4 dl vand ved og lad det simre 2-3 minutter, til det tykner lidt.",
+   "Vend de bagte grønsager og koriander ned i saucen. Nu ligner det noget.",
+   "Ris og aloo gobi i dybe tallerkener, en klat chutney og en klat yoghurt på toppen. Velbekomme!"
+  ]
  }
 }
