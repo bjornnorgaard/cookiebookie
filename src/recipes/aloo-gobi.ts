@@ -16,7 +16,7 @@ export const alooGobi: Recipe = {
     datePublished: new Date(2026, Months.December, 8),
     diets: ['vegetarian'],
     nutrition: { kcalPerServing: 712, proteinG: 20, carbsG: 134, fatG: 14 },
-    longDesc: "Aloo er kartoffel, gobi er blomkål - nu kan du spille klog ved bordet, og det ved jeg, du gør. Har du det stramt med blomkål, er det fordi nogen har kogt den ihjel for dig. Her bliver den bagt og druknet i krydderier, som et ordentligt menneske ville gøre det.",
+    longDesc: "Aloo betyder kartoffel og gobi betyder blomkål - så har du også lært noget i dag. Har du det stramt med blomkål, er det fordi nogen har kogt den ihjel for dig. Her bliver den bagt og druknet i krydderier, som et ordentligt menneske ville gøre det.",
     ingredients: [
         { name: "Kartofler", amount: { qty: 1000, unit: "g" } },
         { name: "Blomkål", amount: { qty: 550, unit: "g" } },
