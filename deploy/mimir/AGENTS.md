@@ -9,6 +9,16 @@ This app today (`cookiebookie` in the cluster repository):
 | `services.test.yaml` | test | `web` | `gitops/workloads/cookiebookie/values-test.yaml` |
 | `services.yaml` | prod | `web` | `gitops/workloads/cookiebookie/values-prod.yaml` |
 
+## What the cluster offers
+
+Before designing a feature that needs something from the cluster (a database, file storage, a public URL, a secret, telemetry, a background worker, a helper container), read **`docs/app-capabilities.md` in the `mimir` repository**. It lists what is available, what is not, and whether you can do it here or need the cluster repo first.
+
+- Sibling checkout: `../mimir/docs/app-capabilities.md` (adjust the path to where `mimir` is cloned)
+- GitHub (private repo): https://github.com/bjornnorgaard/mimir/blob/main/docs/app-capabilities.md
+- CLI: `gh api repos/bjornnorgaard/mimir/contents/docs/app-capabilities.md -H 'Accept: application/vnd.github.raw'`
+
+If you cannot read it, ask the cluster operator rather than guessing.
+
 ## What you can change here
 
 Anything about a service that already runs: image, ports, probes, non-secret `env`, `singleton`. Keep `tag:` directly under `image:` so CI can pin it.
