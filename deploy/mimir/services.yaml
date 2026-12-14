@@ -1,7 +1,7 @@
 services:
   web:
     image:
-      tag: "8837ae7c500e0559f7f1b40bfa5ba72f9885e2d1"
+      tag: "24c4db114058be63a46757bdf879cd89ff4f1de1"
       repository: ghcr.io/bjornnorgaard/cookiebookie
     ports:
       - name: http
