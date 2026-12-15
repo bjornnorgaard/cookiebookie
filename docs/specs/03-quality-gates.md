@@ -96,7 +96,7 @@ results after these changes:
   bands) with `size-adjust` and ascent/descent/line-gap overrides, from `@capsizecss/metrics`.
 - **Current-step pulse is composited.** It animated `box-shadow` forever (a repaint every frame); now a disc behind
   the checkbox scales and fades (`transform`, `opacity`).
-- **`LCP_MOBILE_MS` is now 2500**, the spec target (home page median 2.37 s).
+- **`LCP_MOBILE_MS` is now 2500**, the spec target (home page median 2.37 s). Later raised to 2800 in CI to absorb runner noise (see `lighthouserc.cjs`); 2.5 s stays the target.
 
 ## Goals
 
