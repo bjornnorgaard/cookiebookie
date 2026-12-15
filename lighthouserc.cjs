@@ -43,7 +43,10 @@ module.exports = {
 				blockedUrlPatterns: BLOCKED,
 				// The 404 page answers with a real 404; audit it instead of aborting.
 				ignoreStatusCode: true,
-				chromeFlags: '--headless --no-sandbox --disable-gpu'
+				// The consent notice fades in (svelte fly, 380 ms); Lighthouse sometimes sampled it mid-fade and reported
+				// colour-contrast failures on `.choice.yes` (a11y 0.96-0.97) on CI and locally. Reduced motion makes it appear
+				// instantly (the component honours prefers-reduced-motion), so the audit no longer depends on timing.
+				chromeFlags: '--headless --no-sandbox --disable-gpu --force-prefers-reduced-motion'
 			}
 		},
 		assert: {
